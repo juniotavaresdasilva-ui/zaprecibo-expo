@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ZapRecibo",
+    "slug": "zaprecibo",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.pegaclick.zaprecibo",
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#075E54"
+      },
+      "permissions": []
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "zaprecibo-expo-v3",
+  "version": "1.0.2",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "doctor": "npx expo-doctor",
+    "build:android": "eas build -p android --profile production"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "latest",
+    "expo": "latest",
+    "expo-clipboard": "latest",
+    "expo-status-bar": "latest",
+    "react": "latest",
+    "react-native": "latest"
+  },
+  "devDependencies": {
+    "@babel/core": "latest"
+  }
+}
